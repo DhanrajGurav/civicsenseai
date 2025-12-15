@@ -1,0 +1,16 @@
+[
+  {
+    "name": "PM Awas Yojana",
+    "category": "Housing",
+    "eligibility": "Low-income families",
+    "benefits": "Affordable housing",
+    "documents": "Aadhar card, income certificate"
+  },
+  {
+    "name": "PM Kisan Samman Nidhi",
+    "category": "Agriculture",
+    "eligibility": "Small and marginal farmers",
+    "benefits": "₹6000 per year",
+    "documents": "Land records, Aadhar card"
+  }
+]
